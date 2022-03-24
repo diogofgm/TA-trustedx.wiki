@@ -1,4 +1,3 @@
-# TrustedX Add-on for Splunk
 
 ## System requirements
 - Splunk 7.0 or newer
