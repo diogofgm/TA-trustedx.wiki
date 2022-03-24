@@ -33,6 +33,3 @@ You can file bug reports on our [GitHub issue tracker](https://github.com/diogof
 **Support is a volunteer effort** and there is no guaranteed response time.
 
 
-## Online documentation
-http://ta-trustedx.readthedocs.org
-
